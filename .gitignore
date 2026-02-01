@@ -1,0 +1,10 @@
+outputs
+*.txt
+metrics/
+metric/
+calucate_sim.py
+*.zip
+command.txt
+test_grad.py
+prompt_exist_list.py
+prompt_list.py
